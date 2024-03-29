@@ -1,4 +1,4 @@
-: # API Documentation :
+# API Documentation
 ## Notes
 1. Every operation takes the parameter _**connid**_ and the _**locale**_
 2. The result string is always a json which either succeeded or failed.
@@ -16,3 +16,6 @@
 3. ## API calls
 |SN|Operation|Description|Parameters|Results|Comment|
 |---|---|---|---|---|---|
+|1|getallusers|Fetches all type of users|* utype -- The type of user (parent, teacher, administrator)| * userid -- <br/> * username -- The unique name used to login <br/> * surname -- <br/> * othernames -- <br/> * emailaddress -- <br/> * phonenumber --  <br/> * dob -- <br/> *gender -- <br/> * locale -- the user's default language <br/> * onidle -- what to do for this user when timed out <br/> * position -- for administrive staff only | 
+|2|createuser| Creates a new user | * utype -- The user's type (parent, admin, teacher) <br/> * username -- used for login <br/> * surname -- The user's first name <br/> * othernames -- The user's middle and last name <br/> * emailaddress -- <br/> * phonenumber -- <br/> * gender -- <br/> * dob -- The date of birth <br/> * pob -- The place of birth <br/> * onidle -- <br/> * localee -- The default language  <br/> * position -- For administrator only | Same as getusers |  
+|3|modifyuser| Modifies certain information about a user | *userid -- The user's id <br/> * Same info as createuser | Same as getusers | Not all info are can be modified |
